@@ -1,0 +1,6 @@
+{
+  "name": "أدوات PDF",
+  "description": "تطبيق عربي متكامل وسريع لمعالجة ملفات PDF محلياً على جهازك بخصوصية تامة: دمج، تقسيم، تحويل الصور، ضغط وتنظيم الصفحات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
